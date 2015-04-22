@@ -97,5 +97,5 @@ double pointpredict(reg_object obj, double *inp, double *varcovar, double *var);
 
 ### Deallocate Object Obj when the computation is finished
 ```
- reg_free(obj);
+ free_reg(obj);
 ```
