@@ -28,5 +28,14 @@ For multiple regressions p > 2
 	int df_RSS;// df due to Residuals
 	double FStat;// F Statistics
 	double PVal;// P Values (F)
-	bparam beta[1];
+	bparam beta[1]; // Regression Parameters object beta ( p Parameters) . See below
+```
+
+#### Regression Parameters beta
+
+```
+	double value;// Parameter Value. ith Parameter value can be accessed by [ (obj->beta+i)->value ]
+	double lower;// Parameter Lower Limit [ (obj->beta+i)->lower ]
+	double upper;// Parameter Upper Limit [ (obj->beta+i)->upper ]
+        double stdErr;// Parameter Standard Error. [ (obj->beta+i)->stdErr ]
 ```
