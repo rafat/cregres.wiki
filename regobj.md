@@ -65,3 +65,37 @@ void regress_poly(reg_object obj, double *x, double *y, double *res, double *var
 // varcovar - Variance-Covariance Matrix of Size p*p
 // alpha - Determines Confidence interval (1-alpha) * 100%
 ```
+
+### Functions associated with REG method
+
+```
+
+void summary(reg_object obj);// Prints Regression Summary
+
+void anova(reg_object obj);// Prints ANOVA
+
+void confint(reg_object obj);// Prints Confidence Intervals
+
+void zerohyp_val(reg_object obj, double *tval, double *pval);
+// Prints Null Hypothesis t-test and associated probabilities values
+// Even though the function also returns t values and probabilities value vectors of size p
+// each it is recommended that you calculate the values yourself if you are using the code
+// only to access these values as screen printing is an expensive operation that can slow 
+// down the code. See the function zerohyp_val in the file regression.c and strip away all the
+// printf functions
+
+double pointpredict(reg_object obj, double *inp, double *varcovar, double *var);
+// Point prediction.
+// inp - (p-1) Input Vector
+// varcovar - Variance Covariance matrix obtained from regress and regress_poly functions
+// var - Variance vector of size 2
+// var[0] - Variance of Mean Prediction
+// var[1] - Variance Of Individual Prediction
+// Output is a double value
+
+```
+
+### Deallocate Object Obj when the computation is finished
+```
+ reg_free(obj);
+```
