@@ -39,3 +39,29 @@ For multiple regressions p > 2
 	double upper;// Parameter Upper Limit [ (obj->beta+i)->upper ]
         double stdErr;// Parameter Standard Error. [ (obj->beta+i)->stdErr ]
 ```
+### Regression Methods (regress and regress_poly)
+
+```
+void regress(reg_object obj, double *x, double *y, double *res, double *varcovar, double alpha);
+// Performs Regression Y = b0 + b1 * X1 + b2 * X2 + ... + b(p-1) * X(p-1) + u
+
+// obj - created using reg_init
+// x - Independent Variables Vector of size (p-1) * N arranged as x = [x1,x2,....x(p-1)]
+// y - Dependent Variable of size N
+// res - residual vector of size N
+// varcovar - Variance-Covariance Matrix of Size p*p
+// alpha - Determines Confidence interval (1-alpha) * 100%
+
+```
+
+```
+void regress_poly(reg_object obj, double *x, double *y, double *res, double *varcovar, double alpha);
+// Performs Regression Y = b0 + b1 * X + b2 * X^2 + ... + b(p-1) * X^(p-1) + u
+
+// obj - created using reg_init
+// x - Independent Variables Vector of size N
+// y - Dependent Variable of size N
+// res - residual vector of size N
+// varcovar - Variance-Covariance Matrix of Size p*p
+// alpha - Determines Confidence interval (1-alpha) * 100%
+```
