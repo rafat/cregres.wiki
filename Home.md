@@ -9,7 +9,7 @@ git clone https://github.com/rafat/cregres
 ```
 
 
-|**[Usage]()**| How to integrate cregress in your code|
+|**[Usage]()**| How to integrate cregres in your code|
 |:-----------------------------------------------------|:----------------------------------|
 |**[REGRESSION OBJECT]()**| Regression Object Class + Associated Functions            |
 |**[Examples]()**| Examples - Univariate, Multivariate and Polynomial Regressions + ANOVA + Zero Hypothesis Tests  |
