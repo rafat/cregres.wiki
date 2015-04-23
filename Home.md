@@ -11,8 +11,8 @@ git clone https://github.com/rafat/cregres
 
 |**[Usage]()**| How to integrate cregres in your code|
 |:-----------------------------------------------------|:----------------------------------|
-|**[REGRESSION OBJECT]()**| Regression Class + Associated Functions            |
-|**[Examples]()**| Examples - Univariate, Multivariate and Polynomial Regressions + ANOVA + Zero Hypothesis Tests  |
+|**[REGRESSION OBJECT](https://github.com/rafat/cregres/wiki/regobj)**| Regression Class + Associated Functions            |
+|**[Examples](https://github.com/rafat/cregres/wiki/regex)**| Examples - Univariate, Multivariate and Polynomial Regressions + ANOVA + Zero Hypothesis Tests  |
 |**[Functional Approach]()**      | Regression Functional Approach + Examples               |
 |**[Statistics]()**    | Simple Statistics and Probability Distibution Functions |
 |**[References]()**| References (List Being Updated)   |
