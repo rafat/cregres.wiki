@@ -1,20 +1,19 @@
 # Some helpful Statistical and Probability Distribution functions
 
-// N length of the input data
-// Normal Distribution assumed.
-
+> N length of the input data
+> Normal Distribution assumed.
+---
 double mean(double* vec, int N); // Returns mean
 
 double var(double* vec, int N);// Returns Variance
-
-// M Length of the covariance/correlation vector. The maximum lag is M-1 or N-1 , whichever is smaller.
-
+---
+> M Length of the covariance/correlation vector. The maximum lag is M-1 or N-1 , whichever is smaller.
 void autocovar(double* vec, int N, double* acov, int M);
 // Returns autocovariance vector of length min(M-1,N-1)
 // If M > N , the program will indicate the new length of the returned vector 
 
 void autocorr(double* vec, int N, double* acorr, int M);
-// Returns autocovariance vector of length min(M-1,N-1)
+// Returns autocorrelation vector of length min(M-1,N-1)
 // If M > N , the program will indicate the new length of the returned vector 
 
 ## Probability Distributions (pdf,cdf and inverse cdf)
