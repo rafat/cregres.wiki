@@ -15,12 +15,12 @@ double var(double* vec, int N);// Returns Variance
 ```
 void autocovar(double* vec, int N, double* acov, int M);
 ```
-> Returns autocovariance vector of length min(M-1,N-1) If M > N , the program will indicate the new length of the returned vector 
+> Returns autocovariance vector of length min(M-1,N-1). If M > N , you will have to manually set M = N.
 
 ```
 void autocorr(double* vec, int N, double* acorr, int M);
 ```
-> Returns autocorrelation vector of length min(M-1,N-1) If M > N , the program will indicate the new length of the returned vector 
+> Returns autocorrelation vector of length min(M-1,N-1). If M > N , you will have to manually set M = N.
 
 ## Probability Distributions (pdf,cdf and inverse cdf)
 
