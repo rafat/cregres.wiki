@@ -123,9 +123,14 @@ void linreg_multi(int p, double *x, double *y, int N, double* b, double *sigma2,
 	  */ 
 
      /* ci_lower and ci_upper (Confidence Interval Lower and Upper Limits)
-      * ( double vectors of length p)
+      * ( double vectors of length p+1)
       * ci_lower[0] to ci_lower[p-1] corresponding to b[0],...,b[p-1]
 	  * ci_lower[p] - CI Lower Limit corresponding to sigma2 (sigma^2)
       * ci_upper[0] to ci_upper[p-1] corresponding to b[0],...,b[p-1]
 	  * ci_upper[p] - CI Upper Limit corresponding to sigma2 (sigma^2)
       */
+
+```
+void zerohyp_multi(int N,double *b,int p, double *varcovar, double *tval, double *pval)
+
+```
