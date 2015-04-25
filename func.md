@@ -50,3 +50,12 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 	  * anv[6] - P value associated with anv[5] used to reject/accept 
 	  * zero hypothesis
 	  */ 
+         /* ci_lower and ci_upper (Confidence Interval Lower and Upper Limits)
+          * ( double vectors of length 3)
+          * ci_lower[0] - CI Lower Limit corresponding to b[0]
+	  * ci_lower[1] - CI Lower Limit corresponding to b[1]
+	  * ci_lower[2] - CI Lower Limit corresponding to var[0] (sigma^2)
+          * ci_upper[0] - CI Upper Limit corresponding to b[0]
+	  * ci_upper[1] - CI Upper Limit corresponding to b[1]
+	  * ci_upper[2] - CI Upper Limit corresponding to var[0] (sigma^2)
+          */
