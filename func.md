@@ -66,6 +66,8 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 void zerohyp_clrm(int N,double *b, double *val, double *tval, double *pval) {
 
 ```
-        /*
-	 * Zero Hypothesis Test for CLRM
-	 */ 
+
+```
+Zero Hypothesis Test for CLRM
+
+```
