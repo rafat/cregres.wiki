@@ -134,3 +134,7 @@ void linreg_multi(int p, double *x, double *y, int N, double* b, double *sigma2,
 void zerohyp_multi(int N,double *b,int p, double *varcovar, double *tval, double *pval)
 
 ```
+
+```
+Zero Hypothesis Test for Multiple Regression Model
+ N is the length of the data series and p is the total number of parameters. b and varcovar are parameters/Variance-Covariance Matrices obtained from linreg_multi function. tval and pval are double vectors of length 2 each containing Student's T values and the corresponding probability values.
