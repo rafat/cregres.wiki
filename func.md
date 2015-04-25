@@ -63,11 +63,11 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 
 ```
 
-void zerohyp_clrm(int N,double *b, double *val, double *tval, double *pval) {
+void zerohyp_clrm(int N,double *b, double *var, double *tval, double *pval) {
 
 ```
 
 ```
 Zero Hypothesis Test for CLRM
-
+ N is the length of the data series. b and var are parameters/variances obtained from linreg_clrm function. tval and pval are double vectors of length 2 each containing Student's T values and the corresponding probability distribution values.
 ```
