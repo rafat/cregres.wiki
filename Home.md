@@ -15,5 +15,5 @@ git clone https://github.com/rafat/cregres
 |**[Examples](https://github.com/rafat/cregres/wiki/regex)**| Examples - Univariate, Multivariate and Polynomial Regressions + ANOVA + Zero Hypothesis Tests  |
 |**[Functional Approach]()**      | Regression Functional Approach + Examples               |
 |**[Statistics]()**    | Simple Statistics and Probability Distibution Functions |
-|**[References]()**| References (List Being Updated)   |
+|**[References](https://github.com/rafat/cregres/wiki/ref)**| References (List Being Updated)   |
 
