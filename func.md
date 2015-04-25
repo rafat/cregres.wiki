@@ -10,9 +10,10 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 
 	/*
 	 * Classic Linear Regression Model
-	 * 
+	 * y = b[0] + b[1] * x + u
 	 * x,y and res are all of same length - N
-	 * 
+	 * where res is the residual
+         *
 	 * alpha is used to determine confidence interval limits
 	 * for a given 100*(1-alpha) % confidence interval
 	 * 
@@ -24,12 +25,12 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 	 */ 
 	
 	/*
-	 * Parameters
+	 * Parameters ( b is a double vector of length 2)
 	 * b[0] - beta1
 	 * b[1] - beta2
 	 */ 
 
-	/*
+	/* Variances ( var is a double vector of length 5)
 	 * var[0] - variance of residuals
 	 * var[1] variance beta1
 	 * var[2] variance beta2
@@ -38,7 +39,7 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 	 */
 	 
 	 /*
-	  * ANOVA
+	  * ANOVA ( anv is a double vector of length 7)
 	  * 
 	  * anv[0] - TSS Total Sum Of Squares
 	  * anv[1] - ESS Explained Sum Of Squares
