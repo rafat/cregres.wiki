@@ -1,6 +1,6 @@
 ## How to integrate cregres in your code
 
-cregres code consisted of C source files and their corresponding headers. You can directly use these files in your code by including "cregres.h" header in your code. 
+CREGRES code consists of several C source files and their corresponding headers. You can directly use these files in your code by including "cregres.h" header in your code. 
 
 ```
 gcc -Wall -c *.c 
