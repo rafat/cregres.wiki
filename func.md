@@ -60,3 +60,12 @@ void linreg_clrm(double *x,double *y, int N, double* b,
 	  * ci_upper[1] - CI Upper Limit corresponding to b[1]
 	  * ci_upper[2] - CI Upper Limit corresponding to var[0] (sigma^2)
       */
+
+```
+
+void zerohyp_clrm(int N,double *b, double *val, double *tval, double *pval) {
+
+```
+        /*
+	 * Zero Hypothesis Test for CLRM
+	 */ 
