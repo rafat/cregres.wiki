@@ -3,8 +3,7 @@
 reg_object obj = reg_init(N,p); // Initialize REG object
 
 // N - Size of Data Vectors (All vectors are assumed to have same length)
-// p - Number of Regression Variables (>= 2). In the simple Univariate case( Y ~ b0 + b1 * X + u) , p = 2 
-For multiple regressions p > 2
+// p - Number of Regression Variables (>= 2) including the intercept term. In the simple Univariate case( Y ~ b0 + b1 * X + u) , p = 2. For multiple regressions p > 2
 
 ```
 
@@ -14,6 +13,7 @@ For multiple regressions p > 2
         int N;// Size of Data vectors
 	int p;// Total Number of Parameters (>= 2)
 	double alpha;// Confidence Interval For Parameters And Residual Variance (1.0 - obj->alpha) * 100
+        int intercept; // intercept value : 1 if intercept is present. 0 otherwise.
 	double sigma;// Residual variance
 	double sigma_lower;// Residual variance Lower Limit
 	double sigma_upper;// Residual variance Upper Limit
