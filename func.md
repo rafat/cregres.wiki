@@ -144,7 +144,7 @@ int main(void) {
 ```
 void linreg_multi(int p, double *x, double *y, int N, double* b, double *sigma2,
 	double *xxti, double *R2, double *res, double alpha, double *anv,
-	double* ci_lower, double* ci_upper);
+	double* ci_lower, double* ci_upper, int intercept);
 ```
 
 	/*
@@ -222,7 +222,7 @@ parameters/Variance-Covariance Matrices obtained from linreg_multi function. tva
 #include "../header/cregres.h"
 
 int main(void) {
-	int N, p;
+	int N, p,intercept;
 	double alpha;
 	double *res2;
 
@@ -257,6 +257,7 @@ int main(void) {
 	double R2[2] = { 0.0, 0.0 };// R2 values R2[0] = R2. R2[1] = R2 adjusted
 	double varcovar[9] = { 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0 };// p * p Variance-Covariance Matrix
 	alpha = 0.05;
+        intercept = 1;
 
 
 	double XX[30] = { 1839, 1844, 1831, 1881, 1883, 1910, 1969, 2016, 2126, 2239, 2336, 2404,
@@ -264,7 +265,7 @@ int main(void) {
 	double YY[15] = { 1673, 1688, 1666, 1735, 1749, 1756, 1815, 1867, 1948, 2048, 2128, 2165,
 		2257, 2316, 2324 };
 
-	linreg_multi(p, XX, YY, N, b2, sig2, varcovar, R2, res2, alpha, anv2, low, up);
+	linreg_multi(p, XX, YY, N, b2, sig2, varcovar, R2, res2, alpha, anv2, low, up,intercept);
 	printf("Estimates Regression Parameters : Beta1 = %lf ,Beta 2 = %lf ,Beta 3 = %lf \n", b2[0], b2[1], b2[2]);
 	printf("sigma2 = %lf , R^2 = %lf R^2 (Adj.) = %lf \n", sig2[0], R2[0], R2[1]);
 
