@@ -8,6 +8,14 @@
 git clone https://github.com/rafat/cregres
 ```
 
+**Install**
+
+```
+cd to root folder
+cmake .
+make
+```
+
 
 |**[Usage](https://github.com/rafat/cregres/wiki/usage)**| How to integrate cregres in your code|
 |:-----------------------------------------------------|:----------------------------------|
