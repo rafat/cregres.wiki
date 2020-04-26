@@ -20,6 +20,7 @@ reg_object obj = reg_init(N,p); // Initialize REG object
 	double r2;// R-Squared
 	double r2adj;// Adjusted R-Squared
 	double R2[2];// R2[0] = r2, R2[1] = r2adj
+        char lls[10];// Least Square methods. "qr" is default. the other two "normal" and "svd"
 	int df;// degree of freedom
 	double TSS;// Total Sum Of Squares
 	double ESS;// Expected Sum Of Squares
@@ -92,6 +93,13 @@ double pointpredict(reg_object obj, double *inp, double *varcovar, double *var);
 // var[0] - Variance of Mean Prediction
 // var[1] - Variance Of Individual Prediction
 // Output is a double value
+
+void setIntercept(reg_object obj,int intercept);
+// intercept = 1 means that intercept coefficient will be calculated. DEFAULT
+// intercept = 0 means that intercept coefficient will be skipped.
+
+void setLLSMethod(reg_object obj,char *llsmethod);
+// set Least Square methods. "qr" is default. the other two "normal" and "svd"
 
 ```
 
