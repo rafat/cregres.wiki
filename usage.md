@@ -1,5 +1,11 @@
 ## How to integrate cregres in your code
 
+**With CMAKE**
+
+cd to the root directory and run cmake . && make
+
+**Without CMAKE**
+
 CREGRES code consists of several C source files and their corresponding headers. You can directly use these files in your code by including "cregres.h" header in your code. 
 
 ```
